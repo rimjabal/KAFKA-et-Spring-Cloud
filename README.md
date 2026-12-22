@@ -111,3 +111,31 @@ Si l’override temporaire ci-dessus a été utilisé :
 ```powershell
 docker compose -f compose.yml -f "C:\Users\ASUS\AppData\Local\Temp\kafka-jvm-override.yml" down -v
 ```
+
+## 6. Captures d’écran
+
+Résultats obtenus en exécutant le projet en local. Les captures de commandes sont des rendus en image de leur sortie réelle.
+
+### Conteneurs Docker et topics Kafka
+
+![Conteneurs Docker et topics Kafka](screenshots/01-docker-kafka.png)
+
+### Producer REST (`/publish` → `T1`)
+
+![Producer REST](screenshots/02-rest-producer.png)
+
+### Consumer Kafka (`T1`)
+
+![Consumer Kafka](screenshots/03-consumer-t1.png)
+
+### Kafka Streams : `count` par page (`T6` → `T7`)
+
+![Résultats Kafka Streams sur T7](screenshots/04-kafka-streams-t7.png)
+
+### Dashboard temps réel (P1 en vert, P2 en rouge)
+
+![Dashboard temps réel](screenshots/05-dashboard.png)
+
+### Flux SSE `/analytics`
+
+![Flux SSE analytics](screenshots/06-analytics-sse.png)
